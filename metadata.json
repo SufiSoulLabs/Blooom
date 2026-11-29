@@ -1,0 +1,6 @@
+{
+  "name": "Canopy",
+  "description": "Achieve your goals and priorities through steady streaks, adaptive guidance, evolving branches of improvement, and thoughtful encouragement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
